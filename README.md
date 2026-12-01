@@ -1,12 +1,11 @@
 # Ex02 Django ORM Web Application
-## Date: 
+## Date: 1-12-26
+## Name: RAMYA M
+## REG NO: 26017329
+
 
 ## AIM
 To develop a Django Application to store and retrieve data from a E-Commerce Website Database for Amazon or Flipkart using Object Relational Mapping(ORM).
-
-
-## ENTITY RELATIONSHIP DIAGRAM
-
 
 
 ## DESIGN STEPS
@@ -24,11 +23,32 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 books
 
 ## PROGRAM
+~~~
+admins.py
+from django.contrib import admin
+from .models import zomato,zomatoAdmin
+admin.site.register(zomato,zomatoAdmin)
+
+models.py
+from django.db import models
+from django.contrib import admin
+class zomato(models.Model):
+    rid=models.IntegerField()
+    rname=models.CharField(max_length=100)
+    cusine=models.CharField()
+    location=models.CharField()
+    rating=models.FloatField()
+
+class zomatoAdmin(admin.ModelAdmin):
+    list_display=('rid','rname','cusine','location','rating')
+
+~~~
+
 
 
 
 ## OUTPUT
-
+![alt text](<../Screenshot 2026-12-01 154208.png>)
 Include the screenshot of your admin page.
 
 
