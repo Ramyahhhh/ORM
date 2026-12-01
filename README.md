@@ -48,8 +48,7 @@ class zomatoAdmin(admin.ModelAdmin):
 
 
 ## OUTPUT
-![alt text](<../Screenshot 2026-12-01 154208.png>)
-Include the screenshot of your admin page.
+![alt text](<Screenshot 2026-12-01 154208.png>)
 
 
 ## RESULT
